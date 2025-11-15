@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="UrbanNest - Find your dream home in the city">
+    <title>UrbanNest - Luxury Urban Living</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="container">
+            <h1 class="brand">UrbanNest</h1>
+            <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#properties">Properties</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#neighborhoods">Neighborhoods</a></li>
+                <li><a href="#agents">Agents</a></li>
+                <li><a href="#contact" class="btn-nav">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" aria-labelledby="hero-heading">
+            <div class="hero-bg"></div>
+            <div class="container">
+                <div class="hero-content">
+                    <span class="hero-tag">Luxury Urban Living</span>
+                    <h2 id="hero-heading" class="hero-title">Find Your Perfect Home in the Heart of the City</h2>
+                    <p class="hero-text">Discover exclusive properties in prime locations. Your dream home awaits.</p>
+
+                    <!-- Search Form -->
+                    <form class="property-search" aria-label="Property search">
+                        <div class="search-group">
+                            <label for="location" class="sr-only">Location</label>
+                            <input type="text" id="location" placeholder="Enter location" aria-label="Location">
+                        </div>
+                        <div class="search-group">
+                            <label for="property-type" class="sr-only">Property Type</label>
+                            <select id="property-type" aria-label="Property type">
+                                <option>Property Type</option>
+                                <option>Apartment</option>
+                                <option>Penthouse</option>
+                                <option>Loft</option>
+                                <option>Condo</option>
+                            </select>
+                        </div>
+                        <div class="search-group">
+                            <label for="price-range" class="sr-only">Price Range</label>
+                            <select id="price-range" aria-label="Price range">
+                                <option>Price Range</option>
+                                <option>$500K - $1M</option>
+                                <option>$1M - $2M</option>
+                                <option>$2M - $5M</option>
+                                <option>$5M+</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn-search">Search Properties</button>
+                    </form>
+
+                    <div class="quick-stats">
+                        <div class="stat-box">
+                            <strong class="stat-num" data-count="500">0</strong>
+                            <span>Premium Properties</span>
+                        </div>
+                        <div class="stat-box">
+                            <strong class="stat-num" data-count="1200">0</strong>
+                            <span>Happy Clients</span>
+                        </div>
+                        <div class="stat-box">
+                            <strong class="stat-num" data-count="15">0</strong>
+                            <span>Years Experience</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Properties -->
+        <section id="properties" class="properties" aria-labelledby="properties-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="properties-heading" class="section-title">Featured Properties</h2>
+                    <div class="view-controls">
+                        <button class="view-btn active" data-view="grid" aria-label="Grid view">
+                            <span>⊞</span>
+                        </button>
+                        <button class="view-btn" data-view="list" aria-label="List view">
+                            <span>☰</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="properties-grid">
+                    <article class="property-card">
+                        <div class="property-image" style="background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.3)), linear-gradient(135deg, #667eea 0%, #764ba2 100%)">
+                            <div class="property-badge">Featured</div>
+                            <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+                        </div>
+                        <div class="property-info">
+                            <div class="property-price">$2,450,000</div>
+                            <h3 class="property-name">Modern Downtown Penthouse</h3>
+                            <p class="property-location">📍 Manhattan, New York</p>
+                            <div class="property-specs">
+                                <span>🛏 3 Beds</span>
+                                <span>🚿 2 Baths</span>
+                                <span>📐 2,400 sq ft</span>
+                            </div>
+                            <button class="btn-view">View Details</button>
+                        </div>
+                    </article>
+
+                    <article class="property-card">
+                        <div class="property-image" style="background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.3)), linear-gradient(135deg, #f093fb 0%, #f5576c 100%)">
+                            <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+                        </div>
+                        <div class="property-info">
+                            <div class="property-price">$1,850,000</div>
+                            <h3 class="property-name">Luxury Waterfront Condo</h3>
+                            <p class="property-location">📍 Miami Beach, FL</p>
+                            <div class="property-specs">
+                                <span>🛏 2 Beds</span>
+                                <span>🚿 2 Baths</span>
+                                <span>📐 1,800 sq ft</span>
+                            </div>
+                            <button class="btn-view">View Details</button>
+                        </div>
+                    </article>
+
+                    <article class="property-card">
+                        <div class="property-image" style="background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.3)), linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)">
+                            <div class="property-badge">New</div>
+                            <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+                        </div>
+                        <div class="property-info">
+                            <div class="property-price">$3,200,000</div>
+                            <h3 class="property-name">Contemporary Urban Loft</h3>
+                            <p class="property-location">📍 San Francisco, CA</p>
+                            <div class="property-specs">
+                                <span>🛏 4 Beds</span>
+                                <span>🚿 3 Baths</span>
+                                <span>📐 3,100 sq ft</span>
+                            </div>
+                            <button class="btn-view">View Details</button>
+                        </div>
+                    </article>
+
+                    <article class="property-card">
+                        <div class="property-image" style="background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.3)), linear-gradient(135deg, #a8edea 0%, #fed6e3 100%)">
+                            <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+                        </div>
+                        <div class="property-info">
+                            <div class="property-price">$1,650,000</div>
+                            <h3 class="property-name">Elegant City Apartment</h3>
+                            <p class="property-location">📍 Chicago, IL</p>
+                            <div class="property-specs">
+                                <span>🛏 2 Beds</span>
+                                <span>🚿 2 Baths</span>
+                                <span>📐 1,600 sq ft</span>
+                            </div>
+                            <button class="btn-view">View Details</button>
+                        </div>
+                    </article>
+
+                    <article class="property-card">
+                        <div class="property-image" style="background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.3)), linear-gradient(135deg, #fa709a 0%, #fee140 100%)">
+                            <div class="property-badge">Hot</div>
+                            <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+                        </div>
+                        <div class="property-info">
+                            <div class="property-price">$2,900,000</div>
+                            <h3 class="property-name">Skyline View Penthouse</h3>
+                            <p class="property-location">📍 Los Angeles, CA</p>
+                            <div class="property-specs">
+                                <span>🛏 3 Beds</span>
+                                <span>🚿 3 Baths</span>
+                                <span>📐 2,800 sq ft</span>
+                            </div>
+                            <button class="btn-view">View Details</button>
+                        </div>
+                    </article>
+
+                    <article class="property-card">
+                        <div class="property-image" style="background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.3)), linear-gradient(135deg, #30cfd0 0%, #330867 100%)">
+                            <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+                        </div>
+                        <div class="property-info">
+                            <div class="property-price">$2,150,000</div>
+                            <h3 class="property-name">Historic District Residence</h3>
+                            <p class="property-location">📍 Boston, MA</p>
+                            <div class="property-specs">
+                                <span>🛏 3 Beds</span>
+                                <span>🚿 2 Baths</span>
+                                <span>📐 2,200 sq ft</span>
+                            </div>
+                            <button class="btn-view">View Details</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features" aria-labelledby="features-heading">
+            <div class="container">
+                <h2 id="features-heading" class="section-title">Why Choose UrbanNest</h2>
+                <div class="features-grid">
+                    <div class="feature-box">
+                        <div class="feature-icon">🔍</div>
+                        <h3>Curated Selection</h3>
+                        <p>Hand-picked premium properties in the most desirable urban locations</p>
+                    </div>
+                    <div class="feature-box">
+                        <div class="feature-icon">💎</div>
+                        <h3>Luxury Standards</h3>
+                        <p>Every property meets our strict quality and luxury criteria</p>
+                    </div>
+                    <div class="feature-box">
+                        <div class="feature-icon">🤝</div>
+                        <h3>Expert Guidance</h3>
+                        <p>Professional agents with deep market knowledge to guide you</p>
+                    </div>
+                    <div class="feature-box">
+                        <div class="feature-icon">🎯</div>
+                        <h3>Personalized Service</h3>
+                        <p>Tailored property recommendations based on your preferences</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Neighborhoods Section -->
+        <section id="neighborhoods" class="neighborhoods" aria-labelledby="neighborhoods-heading">
+            <div class="container">
+                <h2 id="neighborhoods-heading" class="section-title">Explore Prime Neighborhoods</h2>
+                <div class="neighborhoods-grid">
+                    <div class="neighborhood-card" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5)), linear-gradient(135deg, #667eea, #764ba2)">
+                        <h3>Downtown Manhattan</h3>
+                        <p>156 Properties Available</p>
+                        <span class="avg-price">Avg: $2.5M</span>
+                    </div>
+                    <div class="neighborhood-card" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5)), linear-gradient(135deg, #f093fb, #f5576c)">
+                        <h3>South Beach</h3>
+                        <p>89 Properties Available</p>
+                        <span class="avg-price">Avg: $1.8M</span>
+                    </div>
+                    <div class="neighborhood-card" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5)), linear-gradient(135deg, #4facfe, #00f2fe)">
+                        <h3>Pacific Heights</h3>
+                        <p>124 Properties Available</p>
+                        <span class="avg-price">Avg: $3.2M</span>
+                    </div>
+                    <div class="neighborhood-card" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5)), linear-gradient(135deg, #43e97b, #38f9d7)">
+                        <h3>Gold Coast</h3>
+                        <p>78 Properties Available</p>
+                        <span class="avg-price">Avg: $1.6M</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Agents Section -->
+        <section id="agents" class="agents" aria-labelledby="agents-heading">
+            <div class="container">
+                <h2 id="agents-heading" class="section-title">Meet Our Expert Agents</h2>
+                <div class="agents-grid">
+                    <div class="agent-card">
+                        <div class="agent-avatar" style="background: linear-gradient(135deg, #667eea, #764ba2)">MJ</div>
+                        <h3>Michael Jordan</h3>
+                        <p class="agent-title">Senior Real Estate Advisor</p>
+                        <p class="agent-stats">$50M+ in Sales • 120+ Properties Sold</p>
+                        <button class="btn-contact">Contact Agent</button>
+                    </div>
+                    <div class="agent-card">
+                        <div class="agent-avatar" style="background: linear-gradient(135deg, #f093fb, #f5576c)">SP</div>
+                        <h3>Sarah Parker</h3>
+                        <p class="agent-title">Luxury Property Specialist</p>
+                        <p class="agent-stats">$40M+ in Sales • 95+ Properties Sold</p>
+                        <button class="btn-contact">Contact Agent</button>
+                    </div>
+                    <div class="agent-card">
+                        <div class="agent-avatar" style="background: linear-gradient(135deg, #4facfe, #00f2fe)">DL</div>
+                        <h3>David Lee</h3>
+                        <p class="agent-title">Investment Property Expert</p>
+                        <p class="agent-stats">$35M+ in Sales • 85+ Properties Sold</p>
+                        <button class="btn-contact">Contact Agent</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact" aria-labelledby="contact-heading">
+            <div class="container">
+                <div class="contact-content">
+                    <h2 id="contact-heading">Ready to Find Your Dream Home?</h2>
+                    <p>Get in touch with our team of experts today</p>
+                    <form class="contact-form" aria-label="Contact form">
+                        <div class="form-row">
+                            <input type="text" placeholder="Your Name" aria-label="Your name" required>
+                            <input type="email" placeholder="Your Email" aria-label="Your email" required>
+                        </div>
+                        <div class="form-row">
+                            <input type="tel" placeholder="Phone Number" aria-label="Phone number" required>
+                            <select aria-label="Interested in">
+                                <option>Interested In</option>
+                                <option>Buying</option>
+                                <option>Selling</option>
+                                <option>Renting</option>
+                            </select>
+                        </div>
+                        <textarea placeholder="Message" aria-label="Your message" rows="4" required></textarea>
+                        <button type="submit" class="btn-submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="brand">UrbanNest</h3>
+                    <p>Your trusted partner in finding luxury urban properties.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#properties">Properties</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#neighborhoods">Neighborhoods</a></li>
+                        <li><a href="#agents">Agents</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>📞 (555) 123-4567</li>
+                        <li>📧 info@urbannest.com</li>
+                        <li>📍 123 Park Ave, New York</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#facebook" aria-label="Facebook">FB</a>
+                        <a href="#instagram" aria-label="Instagram">IG</a>
+                        <a href="#twitter" aria-label="Twitter">TW</a>
+                        <a href="#linkedin" aria-label="LinkedIn">IN</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 UrbanNest. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

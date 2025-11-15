@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LuxeWear - Premium fashion for the modern wardrobe">
+    <title>LuxeWear - Elevate Your Style</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
+    <header class="header" role="banner">
+        <div class="announcement-bar" role="complementary" aria-label="Promotional announcement">
+            <p>Free Shipping on Orders Over $100 | Limited Time Offer</p>
+        </div>
+        <nav class="navbar" role="navigation" aria-label="Main navigation">
+            <div class="container">
+                <div class="nav-left">
+                    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <h1 class="brand">LuxeWear</h1>
+                </div>
+                <ul class="nav-center">
+                    <li><a href="#new-arrivals">New Arrivals</a></li>
+                    <li><a href="#collections">Collections</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="nav-right">
+                    <button class="icon-btn" aria-label="Search">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.35-4.35"></path>
+                        </svg>
+                    </button>
+                    <button class="icon-btn" aria-label="Shopping cart (0 items)">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                        <span class="cart-count">0</span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" aria-labelledby="hero-heading">
+            <div class="hero-slider">
+                <article class="hero-slide active" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1200 600%22%3E%3Crect fill=%22%23D4A574%22 width=%221200%22 height=%22600%22/%3E%3C/svg%3E')">
+                    <div class="container">
+                        <div class="hero-content">
+                            <span class="hero-label">Spring Collection 2024</span>
+                            <h2 id="hero-heading" class="hero-title">Embrace The Season</h2>
+                            <p class="hero-description">Discover our latest collection of timeless pieces designed for the modern individual</p>
+                            <button class="btn-primary">Shop Collection</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="hero-slide" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1200 600%22%3E%3Crect fill=%22%232C3E50%22 width=%221200%22 height=%22600%22/%3E%3C/svg%3E')">
+                    <div class="container">
+                        <div class="hero-content">
+                            <span class="hero-label">Premium Essentials</span>
+                            <h2 class="hero-title">Timeless Elegance</h2>
+                            <p class="hero-description">Curated pieces that define sophistication and comfort</p>
+                            <button class="btn-primary">Explore Now</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="hero-slide" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1200 600%22%3E%3Crect fill=%22%238E6F3E%22 width=%221200%22 height=%22600%22/%3E%3C/svg%3E')">
+                    <div class="container">
+                        <div class="hero-content">
+                            <span class="hero-label">Sustainable Fashion</span>
+                            <h2 class="hero-title">Style Meets Conscience</h2>
+                            <p class="hero-description">Ethically sourced materials for the environmentally conscious</p>
+                            <button class="btn-primary">Learn More</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <div class="slider-controls">
+                <button class="slider-dot" aria-label="Go to slide 1"></button>
+                <button class="slider-dot" aria-label="Go to slide 2"></button>
+                <button class="slider-dot" aria-label="Go to slide 3"></button>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="categories" aria-labelledby="categories-heading">
+            <div class="container">
+                <h2 id="categories-heading" class="section-title">Shop By Category</h2>
+                <div class="categories-grid">
+                    <article class="category-card" tabindex="0">
+                        <div class="category-image" style="background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.4)), url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 500%22%3E%3Crect fill=%22%23E8D5C4%22 width=%22400%22 height=%22500%22/%3E%3C/svg%3E')">
+                            <div class="category-overlay">
+                                <h3>Women</h3>
+                                <span class="category-count">240+ items</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="category-card" tabindex="0">
+                        <div class="category-image" style="background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.4)), url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 500%22%3E%3Crect fill=%22%233A4F5C%22 width=%22400%22 height=%22500%22/%3E%3C/svg%3E')">
+                            <div class="category-overlay">
+                                <h3>Men</h3>
+                                <span class="category-count">180+ items</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="category-card" tabindex="0">
+                        <div class="category-image" style="background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.4)), url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 500%22%3E%3Crect fill=%22%23C9A86A%22 width=%22400%22 height=%22500%22/%3E%3C/svg%3E')">
+                            <div class="category-overlay">
+                                <h3>Accessories</h3>
+                                <span class="category-count">95+ items</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Arrivals Section -->
+        <section id="new-arrivals" class="products" aria-labelledby="products-heading">
+            <div class="container">
+                <div class="section-header">
+                    <h2 id="products-heading" class="section-title">New Arrivals</h2>
+                    <div class="filter-buttons" role="group" aria-label="Product filters">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="women">Women</button>
+                        <button class="filter-btn" data-filter="men">Men</button>
+                        <button class="filter-btn" data-filter="accessories">Accessories</button>
+                    </div>
+                </div>
+                <div class="products-grid">
+                    <article class="product-card" data-category="women">
+                        <div class="product-image">
+                            <div class="product-badge">New</div>
+                            <div class="product-placeholder" style="background: linear-gradient(135deg, #E8D5C4, #D4A574)"></div>
+                            <button class="quick-view" aria-label="Quick view product">Quick View</button>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Silk Blend Blouse</h3>
+                            <p class="product-price">
+                                <span class="price-current">$89.00</span>
+                            </p>
+                            <div class="product-colors" role="group" aria-label="Color options">
+                                <button class="color-swatch" style="background: #E8D5C4" aria-label="Beige"></button>
+                                <button class="color-swatch" style="background: #000000" aria-label="Black"></button>
+                                <button class="color-swatch" style="background: #FFFFFF; border: 1px solid #e5e7eb" aria-label="White"></button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product-card" data-category="men">
+                        <div class="product-image">
+                            <div class="product-placeholder" style="background: linear-gradient(135deg, #3A4F5C, #2C3E50)"></div>
+                            <button class="quick-view" aria-label="Quick view product">Quick View</button>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Classic Wool Coat</h3>
+                            <p class="product-price">
+                                <span class="price-current">$249.00</span>
+                            </p>
+                            <div class="product-colors" role="group" aria-label="Color options">
+                                <button class="color-swatch" style="background: #2C3E50" aria-label="Navy"></button>
+                                <button class="color-swatch" style="background: #8B7355" aria-label="Camel"></button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product-card" data-category="women">
+                        <div class="product-image">
+                            <div class="product-badge sale">Sale</div>
+                            <div class="product-placeholder" style="background: linear-gradient(135deg, #F5E6D3, #E8D5C4)"></div>
+                            <button class="quick-view" aria-label="Quick view product">Quick View</button>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Linen Summer Dress</h3>
+                            <p class="product-price">
+                                <span class="price-original">$129.00</span>
+                                <span class="price-current">$89.00</span>
+                            </p>
+                            <div class="product-colors" role="group" aria-label="Color options">
+                                <button class="color-swatch" style="background: #F5E6D3" aria-label="Cream"></button>
+                                <button class="color-swatch" style="background: #D4A574" aria-label="Sand"></button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product-card" data-category="accessories">
+                        <div class="product-image">
+                            <div class="product-badge">New</div>
+                            <div class="product-placeholder" style="background: linear-gradient(135deg, #C9A86A, #8B6F47)"></div>
+                            <button class="quick-view" aria-label="Quick view product">Quick View</button>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Leather Crossbody Bag</h3>
+                            <p class="product-price">
+                                <span class="price-current">$159.00</span>
+                            </p>
+                            <div class="product-colors" role="group" aria-label="Color options">
+                                <button class="color-swatch" style="background: #8B6F47" aria-label="Tan"></button>
+                                <button class="color-swatch" style="background: #000000" aria-label="Black"></button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product-card" data-category="men">
+                        <div class="product-image">
+                            <div class="product-placeholder" style="background: linear-gradient(135deg, #4A5568, #2D3748)"></div>
+                            <button class="quick-view" aria-label="Quick view product">Quick View</button>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Merino Wool Sweater</h3>
+                            <p class="product-price">
+                                <span class="price-current">$119.00</span>
+                            </p>
+                            <div class="product-colors" role="group" aria-label="Color options">
+                                <button class="color-swatch" style="background: #2D3748" aria-label="Charcoal"></button>
+                                <button class="color-swatch" style="background: #718096" aria-label="Gray"></button>
+                                <button class="color-swatch" style="background: #2C5282" aria-label="Navy"></button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product-card" data-category="women">
+                        <div class="product-image">
+                            <div class="product-placeholder" style="background: linear-gradient(135deg, #FAF5F0, #E8D5C4)"></div>
+                            <button class="quick-view" aria-label="Quick view product">Quick View</button>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Cashmere Cardigan</h3>
+                            <p class="product-price">
+                                <span class="price-current">$189.00</span>
+                            </p>
+                            <div class="product-colors" role="group" aria-label="Color options">
+                                <button class="color-swatch" style="background: #E8D5C4" aria-label="Beige"></button>
+                                <button class="color-swatch" style="background: #F5E6D3" aria-label="Ivory"></button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Collections Section -->
+        <section id="collections" class="collections" aria-labelledby="collections-heading">
+            <div class="container-fluid">
+                <h2 id="collections-heading" class="section-title">Featured Collections</h2>
+                <div class="collections-showcase">
+                    <article class="collection-large" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5)), url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 800 600%22%3E%3Crect fill=%22%23D4A574%22 width=%22800%22 height=%22600%22/%3E%3C/svg%3E')">
+                        <div class="collection-content">
+                            <h3>Sustainable Essentials</h3>
+                            <p>Eco-friendly fashion that doesn't compromise on style</p>
+                            <button class="btn-outline-white">Shop Collection</button>
+                        </div>
+                    </article>
+                    <div class="collection-small-group">
+                        <article class="collection-small" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5)), url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect fill=%22%232C3E50%22 width=%22400%22 height=%22300%22/%3E%3C/svg%3E')">
+                            <div class="collection-content">
+                                <h3>Urban Minimalist</h3>
+                                <button class="btn-text">Explore</button>
+                            </div>
+                        </article>
+                        <article class="collection-small" style="background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5)), url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect fill=%22%23C9A86A%22 width=%22400%22 height=%22300%22/%3E%3C/svg%3E')">
+                            <div class="collection-content">
+                                <h3>Luxe Accessories</h3>
+                                <button class="btn-text">Explore</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about" aria-labelledby="about-heading">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2 id="about-heading">Crafted With Care</h2>
+                        <p class="lead">At LuxeWear, we believe that fashion should be both beautiful and responsible. Every piece in our collection is thoughtfully designed and ethically produced.</p>
+                        <div class="about-features">
+                            <div class="about-feature">
+                                <div class="feature-icon">✓</div>
+                                <div class="feature-text">
+                                    <h4>Sustainable Materials</h4>
+                                    <p>Organic cotton, recycled fibers, and eco-friendly dyes</p>
+                                </div>
+                            </div>
+                            <div class="about-feature">
+                                <div class="feature-icon">✓</div>
+                                <div class="feature-text">
+                                    <h4>Fair Trade Production</h4>
+                                    <p>Supporting artisans and ensuring fair wages</p>
+                                </div>
+                            </div>
+                            <div class="about-feature">
+                                <div class="feature-icon">✓</div>
+                                <div class="feature-text">
+                                    <h4>Timeless Design</h4>
+                                    <p>Classic pieces that transcend seasonal trends</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-visual">
+                        <div class="visual-grid">
+                            <div class="visual-item" style="background: linear-gradient(135deg, #E8D5C4, #D4A574)"></div>
+                            <div class="visual-item" style="background: linear-gradient(135deg, #2C3E50, #3A4F5C)"></div>
+                            <div class="visual-item large" style="background: linear-gradient(135deg, #C9A86A, #8B6F47)"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section id="contact" class="newsletter" aria-labelledby="newsletter-heading">
+            <div class="container">
+                <div class="newsletter-content">
+                    <h2 id="newsletter-heading">Stay In The Loop</h2>
+                    <p>Subscribe to receive exclusive offers, style tips, and first access to new collections</p>
+                    <form class="newsletter-form" aria-label="Newsletter subscription">
+                        <input type="email" placeholder="Enter your email address" aria-label="Email address" required>
+                        <button type="submit" class="btn-primary">Subscribe</button>
+                    </form>
+                    <p class="newsletter-note">We respect your privacy. Unsubscribe at any time.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3 class="brand">LuxeWear</h3>
+                    <p>Elevating your wardrobe with timeless, sustainable fashion.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Pinterest">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <path d="M8 12h8M12 8v8"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#new-arrivals">New Arrivals</a></li>
+                        <li><a href="#collections">Collections</a></li>
+                        <li><a href="#sale">Sale</a></li>
+                        <li><a href="#gift">Gift Cards</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#shipping">Shipping Info</a></li>
+                        <li><a href="#returns">Returns</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#sustainability">Sustainability</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                        <li><a href="#press">Press</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LuxeWear. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#privacy">Privacy Policy</a>
+                    <a href="#terms">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
